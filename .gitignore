@@ -1,0 +1,68 @@
+# ==============================
+# AFT reproduction: GitHub rules
+# ==============================
+
+# Python bytecode and local test/tool caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local virtual environments and secrets
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# IDE and assistant-local settings
+.idea/
+.vscode/
+.claude/
+.agents/
+
+# Local experiment outputs and checkpoints
+**/runs/
+**/runs_*/
+**/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tensorboard/
+
+# Datasets and downloaded archives
+# Keep datasets locally, but do not upload them to GitHub.
+aft_reproduction/data/*
+!aft_reproduction/data/.gitkeep
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.rar
+
+# Logs, metrics and temporary files
+*.log
+*.jsonl
+*.tmp
+*.temp
+*.bak
+tmp/
+temp/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Generated documentation/rendering artifacts
+*.aux
+*.out
+*.toc
+*.synctex.gz
