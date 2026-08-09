@@ -1,6 +1,6 @@
 # AFT 论文复现审计与当前状态
 
-审计对象：`a.pdf`，*An Attention Free Transformer*，arXiv:2105.14103v2。
+审计对象：`aft.pdf`，*An Attention Free Transformer*，arXiv:2105.14103v2。
 
 ## 结论
 

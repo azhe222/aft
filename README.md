@@ -1,6 +1,6 @@
 # AFT 论文复现项目
 
-本目录用于复现论文 **An Attention Free Transformer**（AFT，`a.pdf`）。当前交付包含：
+本目录用于复现论文 **An Attention Free Transformer**（AFT，`aft.pdf`）。当前交付包含：
 
 - 与论文公式和因果性对齐的 `faithful/` 实现；
 - 真实 Enwik8 数据上的最低成本端到端训练结果；
@@ -11,8 +11,8 @@
 
 ```text
 D:\aft\
-├── a.pdf                         # 论文原文
-├── 2105.14103v2的全文翻译.pdf     # 论文中文翻译
+├── aft.pdf                       # 论文原文
+├── aft全文翻译.pdf                # 论文中文翻译
 ├── README.md                     # 本文件
 └── aft_reproduction\
     ├── data\
