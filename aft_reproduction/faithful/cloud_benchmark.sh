@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 云端基准脚本：在 GPU 实例上快速验证环境、跑通单元测试，并对两个论文级
+# GPU 基准脚本：快速验证环境、跑通单元测试，并对两个论文级
 # 模型各做 1 个优化步的吞吐/显存基准。
 #
 # 用法：在 aft_reproduction 目录执行 bash faithful/cloud_benchmark.sh

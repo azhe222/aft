@@ -8,8 +8,7 @@
   T=1024，batch 128，100 epoch，weight decay 0.5。
 
 论文没有披露 warmup 步数和 CIFAR 首 token 的处理；本项目明确选择
-warmup=4000（Vaswani 默认）并在数据侧加入 BOS，这些选择在
-REPRODUCTION_AUDIT.md 中有记录。
+warmup=4000（Vaswani 默认）并在数据侧加入 BOS。
 """
 
 from __future__ import annotations
