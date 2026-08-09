@@ -88,6 +88,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--position-dim", type=int, default=None)
     parser.add_argument("--epochs", type=int, default=None)
     parser.add_argument("--warmup-steps", type=int, default=None)
+    parser.add_argument(
+        "--aft-type",
+        choices=("local", "simple", "full"),
+        default=None,
+        help="override AFT variant; default comes from the paper preset",
+    )
     return parser.parse_args()
 
 
@@ -113,6 +119,7 @@ def resolve_config(args: argparse.Namespace) -> ExperimentConfig:
             "position_dim",
             "epochs",
             "warmup_steps",
+            "aft_type",
         )
         if getattr(args, field) is not None
     }
