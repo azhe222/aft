@@ -28,6 +28,8 @@ python -m faithful.train --preset enwik8_deep_narrow --micro-batch-size 4 --effe
 
 若只测 GPU 算力而不测数据读取，可再加 `--synthetic-data`。它使用确定性的等长自回归 token，只适用于吞吐和显存测试，绝不能用于报告模型质量。
 
+做 AFT 变体消融时可用 `--aft-type local|simple|full` 覆盖预设的变体（默认跟随 preset，Enwik8/CIFAR 为 local）。
+
 显存不足时添加 `--gradient-checkpointing`。它保持模型和数学结果不变，以额外重算换取更低的激活显存。
 
 本地轻量验证：
@@ -51,7 +53,9 @@ python -m faithful.train_imagenet --data-dir X:\imagenet --variant small --heads
 
 该脚本使用 DeiT 的 300 epoch、AdamW、RandAugment、Mixup、CutMix、random erasing、label smoothing、warmup + cosine 配方；模型严格移除了 class token 和位置嵌入，并在末层后做全局平均池化。
 
-最低成本端到端复现结果、5090 实测吞吐和费用边界见 `MINIMAL_REPRODUCTION.md`。
+实验结果、5090 实测吞吐和费用边界统一记录在仓库根目录 `README.md` 的“本机补充实验”与“云端基准与费用边界”章节。
+
+2026-08-09 的本机补充实验（CIFAR-10 真实数据冒烟、Enwik8 变体/窗口消融、500 步收敛曲线）的完整指标见仓库根目录 `aft_reproduction/runs_local/README.md`（该目录被 .gitignore 忽略，仅存本地）。
 
 ## 论文目标
 
